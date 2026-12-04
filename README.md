@@ -40,7 +40,7 @@ Execute the program using runserver command.
     <main class="page">
         <header class="site-header">
             <img class="college-logo" src="{% static 'timetable/logo.png' %}" alt="Saveetha Autonomous Engineering College">
-            <h2>SLOT TIME TABLE - HEMPRAKASH.S (26016351)</h2>
+            <h2>SLOT TIME TABLE - SUGAVARMAN K P (26015785)</h2>
         </header>
         <div class="table-wrap">
             <table class="timetable">
