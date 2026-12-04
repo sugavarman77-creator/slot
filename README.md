@@ -25,85 +25,58 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-```
-timetable.html
 
+```html
 {% load static %}
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A weekly slot timetable. View classes by weekday and period.">
-  <title>My Slot Timetable</title>
-  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slot Time Table</title>
+    <link rel="stylesheet" href="{% static 'timetable/styles.css' %}">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="topbar">
-      <a class="brand" href="/" aria-label="Slot timetable home">
-        <img src="{% static 'images/logo.png' %}" alt="College logo">
-        <span>My Timetable</span>
-      </a>
-      <span class="term-tag">WEEKLY SLOTS</span>
-    </header>
-
-    <main>
-      <section class="intro" aria-labelledby="page-title">
-        <div>
-          <p class="eyebrow">Plan your week</p>
-          <h1 id="page-title">Slot Timetable</h1>
-          <p class="subtitle">Your classes, arranged by day and period.</p>
-        </div>
-        <button class="print-button" type="button" onclick="window.print()">Print timetable</button>
-      </section>
-
-      <aside class="sample-note" role="note">
-        <strong>Example schedule</strong>
-        <span>Replace these sample subjects and times with your official timetable.</span>
-      </aside>
-
-      <section class="timetable-card" aria-label="Weekly class timetable">
-        <div class="table-scroll" tabindex="0" aria-label="Scrollable timetable">
-          <table>
-            <caption class="sr-only">Example weekly timetable from Monday to Friday</caption>
-            <thead>
-              <tr>
-                <th class="period-heading" scope="col">Period</th>
-                {% for day in days %}<th scope="col">{{ day }}</th>{% endfor %}
-              </tr>
-            </thead>
-            <tbody>
-              {% for row in rows %}
-              <tr>
-                <th class="period-cell" scope="row">
-                  <span class="period-number">Period {{ row.number }}</span>
-                  <span class="period-time">{{ row.time }}</span>
-                </th>
-                {% for subject in row.classes %}
-                <td><span class="subject-pill {{ subject.kind }}">{{ subject.name }}</span></td>
+    <main class="page">
+        <header class="site-header">
+            <img class="college-logo" src="{% static 'timetable/logo.png' %}" alt="Saveetha Autonomous Engineering College">
+            <h2>SLOT TIME TABLE - HEMPRAKASH.S (26016351)</h2>
+        </header>
+        <div class="table-wrap">
+            <table class="timetable">
+                <tr>
+                    <th>Day/Time</th><th>Monday</th><th>Tuesday</th>
+                    <th>Wednesday</th><th>Thursday</th><th>Friday</th>
+                </tr>
+                {% for row in rows %}
+                <tr>
+                    <th class="slot">{{ row.time }}</th>
+                    {% if row.lunch %}
+                    <td colspan="5">L U N C H</td>
+                    {% else %}
+                        {% for cell in row.cells %}
+                        <td class="{{ cell.kind }}" colspan="{{ cell.span }}">{{ cell.label }}</td>
+                        {% endfor %}
+                    {% endif %}
+                </tr>
                 {% endfor %}
-              </tr>
-              {% endfor %}
-            </tbody>
-          </table>
+            </table>
         </div>
-        <footer class="card-footer">
-          <span><i class="legend-dot lecture-dot"></i> Class</span>
-          <span><i class="legend-dot practical-dot"></i> Lab or project</span>
-          <span><i class="legend-dot activity-dot"></i> Activity</span>
-        </footer>
-      </section>
+        <div class="table-wrap subjects-wrap">
+            <table class="subjects">
+                <tr><th>S. No.</th><th>Subject Code</th><th>Subject Name</th></tr>
+                {% for subject in subjects %}
+                <tr>
+                    <td>{{ forloop.counter }}.</td>
+                    <td>{{ subject.code }}</td>
+                    <td class="subject-name">{{ subject.name }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
     </main>
-
-    <footer class="site-footer">
-      <span>Built with Django, HTML and CSS</span>
-      <span>Monday – Friday · 6 periods</span>
-    </footer>
-  </div>
 </body>
 </html>
-
 ```
 
 ## OUTPUT
