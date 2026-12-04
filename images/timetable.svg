@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="950" viewBox="0 0 1600 950">
+<rect width="1600" height="950" fill="#fff"/>
+<g font-family="Georgia,serif" text-anchor="middle">
+<text x="800" y="95" fill="#164b91" font-family="Arial,sans-serif" font-size="54" font-weight="700">SAVEETHA ENGINEERING COLLEGE</text>
+<rect x="585" y="112" width="430" height="54" fill="#df2525"/><text x="800" y="151" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="700">AUTONOMOUS</text>
+<text x="800" y="196" fill="#164b91" font-family="Arial,sans-serif" font-size="25">Approved by AICTE  |  Affiliated to Anna University</text>
+<rect x="1300" y="35" width="230" height="155" fill="#164b91"/><text x="1415" y="82" fill="white" font-family="Arial,sans-serif" font-size="24">TNEA CODE</text><text x="1415" y="158" fill="white" font-family="Arial,sans-serif" font-size="72" font-weight="700">1216</text>
+<text x="800" y="275" font-size="38" font-weight="700" fill="#111">SLOT TIME TABLE - SUGAVARMAN K P (26015785)</text>
+</g>
+<g transform="translate(45 325)" stroke="#333" stroke-width="2">
+<rect width="1510" height="500" fill="#13bfd0"/>
+<rect width="1510" height="83" fill="#ffe500"/>
+<rect width="245" height="500" fill="#ffe500"/>
+<path d="M245 0V500 M456 0V500 M667 0V500 M878 0V500 M1089 0V500 M1300 0V500 M0 83H1510 M0 188H1510 M0 293H1510 M0 398H1510" fill="none"/>
+</g>
+<g font-family="Georgia,serif" font-size="31" text-anchor="middle" fill="#111">
+<g font-weight="700">
+<text x="167" y="378">Day/Time</text><text x="395" y="378">Monday</text><text x="606" y="378">Tuesday</text><text x="817" y="378">Wednesday</text><text x="1028" y="378">Thursday</text><text x="1239" y="378">Friday</text><text x="1450" y="378">Saturday</text>
+<text x="167" y="455">8:00 – 9:30</text><text x="167" y="560">9:45 – 11:15</text><text x="167" y="665">1:15 – 2:45</text><text x="167" y="770">3:00 – 4:30</text>
+</g>
+<text x="395" y="455">Maths</text><text x="606" y="455">English</text><text x="817" y="455">Maths</text><text x="1028" y="455">—</text><text x="1239" y="455">Python</text><text x="1450" y="455" font-size="25">Computer</text><text x="1450" y="485" font-size="25">Architecture</text>
+<text x="395" y="560">Python</text><text x="606" y="560">English</text><text x="817" y="560">—</text><text x="1028" y="550" font-size="25">Computer</text><text x="1028" y="580" font-size="25">Architecture</text><text x="1239" y="560">—</text><text x="1450" y="560">CDS</text>
+<text x="395" y="665">—</text><text x="606" y="665">Software</text><text x="817" y="665">—</text><text x="1028" y="665">Web</text><text x="1239" y="665">Software</text><text x="1450" y="665">Web</text>
+<text x="395" y="770">Web</text><text x="606" y="770">Python</text><text x="817" y="770">—</text><text x="1028" y="770">—</text><text x="1239" y="770">—</text><text x="1450" y="770">—</text>
+<text x="800" y="895" font-size="26">—  No Class</text>
+</g></svg>
