@@ -81,7 +81,7 @@ Execute the program using runserver command.
 
 ## OUTPUT
 
-![alt text](<Screenshot (8).png>)
+![Sugavarman Timetable](images/timetable.svg)
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
 
